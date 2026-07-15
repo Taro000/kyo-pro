@@ -1,0 +1,11 @@
+# ビルド成果物
+a.out
+*.o
+*.dSYM/
+
+# ojが取得するサンプル（再ダウンロード可能）
+contests/**/tests/
+test/
+
+# macOS
+.DS_Store

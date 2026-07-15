@@ -1,0 +1,20 @@
+# Zed(clangd)用設定。コンパイル自体は g++-16 で行う（scripts/test.sh 参照）。
+# clangdにはGCCのlibstdc++ヘッダを直接見せる。
+# 注意: query-driverは使わない — clangdがSDKのstddef.hを誤って優先し
+#       「unknown type name '__darwin_wint_t'」等の誤エラーが出るため。
+CompileFlags:
+  Add:
+    - -std=gnu++23
+    - -nostdinc++
+    - -isystem
+    - /usr/local/opt/gcc/include/c++/16
+    - -isystem
+    - /usr/local/opt/gcc/include/c++/16/x86_64-apple-darwin24
+    - -isystem
+    - /usr/local/opt/gcc/include/c++/16/backward
+    - -isysroot
+    - /Library/Developer/CommandLineTools/SDKs/MacOSX15.sdk
+    - -I/Users/shintaro/Documents/Development/競プロ/kyo-pro/lib/ac-library
+    - -Wall
+    - -Wextra
+    - -DLOCAL

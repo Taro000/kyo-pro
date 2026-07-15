@@ -1,0 +1,32 @@
+[
+  {
+    "label": "AtCoder: Test",
+    "command": "/Users/shintaro/Documents/Development/競プロ/kyo-pro/scripts/test.sh \"$ZED_DIRNAME\"",
+    "reveal": "always",
+    "use_new_terminal": false
+  },
+  {
+    "label": "AtCoder: Test (debug build)",
+    "command": "/Users/shintaro/Documents/Development/競プロ/kyo-pro/scripts/test.sh \"$ZED_DIRNAME\" --debug",
+    "reveal": "always",
+    "use_new_terminal": false
+  },
+  {
+    "label": "AtCoder: Run (手動入力)",
+    "command": "cd \"$ZED_DIRNAME\" && g++-16 -std=gnu++23 -O2 -Wall -Wextra -DLOCAL -I/Users/shintaro/Documents/Development/競プロ/kyo-pro/lib/ac-library -o a.out main.cpp && echo '--- 入力してください (Ctrl-D で終了) ---' && ./a.out",
+    "reveal": "always",
+    "use_new_terminal": false
+  },
+  {
+    "label": "AtCoder: Submit",
+    "command": "export PATH=\"$HOME/.local/bin:$PATH\" && cd \"$ZED_DIRNAME\" && acc submit -- -y",
+    "reveal": "always",
+    "use_new_terminal": false
+  },
+  {
+    "label": "AtCoder: New Contest",
+    "command": "export PATH=\"$HOME/.local/bin:$PATH\" && cd /Users/shintaro/Documents/Development/競プロ/kyo-pro/contests && printf 'コンテストID (例: abc420): ' && read c && acc new \"$c\"",
+    "reveal": "always",
+    "use_new_terminal": false
+  }
+]
