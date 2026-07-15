@@ -19,6 +19,24 @@ acc submit -- -y
 
 Zed では Cmd+Shift+P →「task: spawn」から `AtCoder: Test` / `Submit` / `New Contest` などを実行できる。
 
+## Zed タスク
+### 使い方
+
+基本の起動方法: コマンドパレット（Cmd+Shift+P）で task: spawn と入力 → タスク一覧が出るので選択。実行するとZed下部のターミナルパネルに出力が表示されます。
+
+デフォルトのキーバインドもあります:
+- task: spawn（タスク一覧を開く）: Alt+Shift+T
+- task: rerun（直前のタスクを再実行）: Alt+T ← 「編集→テスト→また編集→またテスト」のループではこれが一番便利です
+
+重要な注意点: Test / Submit / Run は $ZED_DIRNAME（今アクティブなエディタタブのファイルがあるディレクトリ）を対象にします。つまり contests/abc420/a/main.cpp を開いた状態で AtCoder: Test を実行すればA問題がテストされる、という仕組みです。別のファイル（README等）を開いた状態で実行すると失敗します。
+
+### 想定ワークフロー
+
+1. AtCoder: New Contest → abc420 と入力（コンテスト開始時に1回）
+2. contests/abc420/a/main.cpp を開いて実装
+3. Alt+Shift+T → AtCoder: Test（2回目以降は Alt+T だけ）
+4. 全部ACなら AtCoder: Submit
+
 ## コンパイル
 
 ```bash
