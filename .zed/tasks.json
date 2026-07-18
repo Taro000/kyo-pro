@@ -19,7 +19,7 @@
   },
   {
     "label": "AtCoder: Submit",
-    "command": "export PATH=\"$HOME/.local/bin:$PATH\" && cd \"$ZED_DIRNAME\" && acc submit -- -y",
+    "command": "/Users/shintaro/Documents/Development/競プロ/kyo-pro/scripts/submit.sh \"$ZED_DIRNAME\"",
     "reveal": "always",
     "use_new_terminal": false
   },
